@@ -12,3 +12,4 @@ python-dotenv
 python-multipart
 scikit-learn
 rank-bm25
+edge-tts
